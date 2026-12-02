@@ -1,0 +1,287 @@
+[
+  {
+    "id": "team-1",
+    "team_number": 1,
+    "name": "P2RT",
+    "school": "โรงเรียนนานาชาติอริสตา",
+    "member_count": 3,
+    "male_count": 1,
+    "female_count": 2,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "อริสตา นัจสถาปนิก", "nickname": "ริสต้า", "gender": "female" },
+      { "name": "ณัฐรดา ธีรโชตกิติกร", "nickname": "โรส", "gender": "female" },
+      { "name": "ปรัชญ์ มั่นคง", "nickname": "ปรัชญ์", "gender": "male" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-2",
+    "team_number": 2,
+    "name": "A.L.M",
+    "school": "โรงเรียนนานาชาติอริสตา",
+    "member_count": 3,
+    "male_count": 0,
+    "female_count": 3,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "Ladalin Chantul", "nickname": "Lada", "gender": "female" },
+      { "name": "Aeriya Onishi", "nickname": "Aeriko", "gender": "female" },
+      { "name": "Naparudee Pordee", "nickname": "Mashare", "gender": "female" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-3",
+    "team_number": 3,
+    "name": "the Collective Ps",
+    "school": "โรงเรียนนานาชาติอริสตา",
+    "member_count": 3,
+    "male_count": 1,
+    "female_count": 2,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "Patnida Somjai", "nickname": "meda", "gender": "female" },
+      { "name": "Phirachach pawarisphokin", "nickname": "Zane", "gender": "male" },
+      { "name": "Pitchayapa Sanjit", "nickname": "Mona", "gender": "female" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-4",
+    "team_number": 4,
+    "name": "J.T.A. Together",
+    "school": "โรงเรียนเซนต์หลุยส์ ฉะเชิงเทรา",
+    "member_count": 3,
+    "male_count": 2,
+    "female_count": 0,
+    "pending_confirmation_count": 1,
+    "members": [
+      { "name": "กฤษณัฏฐ์ เราพัฒนานนท์", "nickname": "เจ", "gender": "male" },
+      { "name": "กีรติ มะเหศวร", "nickname": "ต้นน้ำ", "gender": "male" },
+      { "name": "เอกกร พิมธรรมมา", "nickname": "อิม", "gender": "pending" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-5",
+    "team_number": 5,
+    "name": "Powerpuff Girls",
+    "school": "โรงเรียนสตรีวิทยา",
+    "member_count": 3,
+    "male_count": 0,
+    "female_count": 3,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "ธัญวรัตน์ มั่นสิทธิกุล", "nickname": "นัชชา", "gender": "female" },
+      { "name": "ปารณีย์ ตณาวิกุล", "nickname": "ปาปา", "gender": "female" },
+      { "name": "กัษมา หาญวุฒิพงศ์", "nickname": "หนูดี", "gender": "female" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-6",
+    "team_number": 6,
+    "name": "G.P.M.",
+    "school": "โรงเรียนนานาชาติอริสตา",
+    "member_count": 3,
+    "male_count": 3,
+    "female_count": 0,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "Punn Tongchoom", "nickname": "Punn", "gender": "male" },
+      { "name": "Punyapat Khowphokinbowonkul", "nickname": "Gusto", "gender": "male" },
+      { "name": "Yukuntron Pordee", "nickname": "Mix", "gender": "male" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-7",
+    "team_number": 7,
+    "name": "ALS carbon dioxide",
+    "school": "โรงเรียนนานาชาติอริสตา",
+    "member_count": 3,
+    "male_count": 3,
+    "female_count": 0,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "Aishi Honda", "nickname": "Aishi", "gender": "male" },
+      { "name": "Pholpat Pattanawanichanan", "nickname": "Lek", "gender": "male" },
+      { "name": "Teetara Najsatapanig", "nickname": "Sydney", "gender": "male" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-8",
+    "team_number": 8,
+    "name": "J.Y.N.",
+    "school": "โรงเรียนนานาชาติอริสตา",
+    "member_count": 3,
+    "male_count": 1,
+    "female_count": 2,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "Jirassaya Utoomporn", "nickname": "Jasper", "gender": "female" },
+      { "name": "Nawat Kidtrong", "nickname": "Nine", "gender": "male" },
+      { "name": "Kanyada boonsri", "nickname": "Yuki", "gender": "female" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-9",
+    "team_number": 9,
+    "name": "L.K.E",
+    "school": "โรงเรียนนานาชาติอริสตา",
+    "member_count": 3,
+    "male_count": 0,
+    "female_count": 3,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "Elisa Najsatapanig", "nickname": "Lisa", "gender": "female" },
+      { "name": "Worawalan Mokham", "nickname": "Kamin", "gender": "female" },
+      { "name": "Alisha Wangyaichim", "nickname": "Elisa", "gender": "female" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-10",
+    "team_number": 10,
+    "name": "GNM group",
+    "school": "โรงเรียนนานาชาติอริสตา",
+    "member_count": 3,
+    "male_count": 1,
+    "female_count": 2,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "Thuwanan Oupwech", "nickname": "Gainto", "gender": "male" },
+      { "name": "Wara malave", "nickname": "Monet", "gender": "female" },
+      { "name": "Nitchanan Kanthawanich", "nickname": "Nice", "gender": "female" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-11",
+    "team_number": 11,
+    "name": "Triotech",
+    "school": "โรงเรียนวังไกลกังวล ในพระบรมราชูปถัมภ์",
+    "member_count": 3,
+    "male_count": 3,
+    "female_count": 0,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "ตรัยคุณ สุนทร", "nickname": "มีน", "gender": "male" },
+      { "name": "ปัญญา พิทักษานนท์กุล", "nickname": "กอล์ฟ", "gender": "male" },
+      { "name": "ปรมะ วิไลรัตน์", "nickname": "ฟอร์ด", "gender": "male" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-12",
+    "team_number": 12,
+    "name": "PP&P",
+    "school": "โรงเรียนดรุณสิกขาลัย",
+    "member_count": 3,
+    "male_count": 3,
+    "female_count": 0,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "ปัญณวัฒน์ บุญภูงา", "nickname": "ปันปัน", "gender": "male" },
+      { "name": "ภูริ ธนังตานุรักษ์", "nickname": "ภูริ", "gender": "male" },
+      { "name": "ณัฎฐภัทร์ธร นาคประเสริฐ", "nickname": "พอดี", "gender": "male" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-13",
+    "team_number": 13,
+    "name": "Sw safeearth",
+    "school": "โรงเรียนสตรีวิทยา",
+    "member_count": 2,
+    "male_count": 0,
+    "female_count": 2,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "พัชรกันย์ กลัดภู่", "nickname": "อันดา", "gender": "female" },
+      { "name": "ธนพัชร์ เหล่าศิริพงศ์", "nickname": "บีบี", "gender": "female" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-14",
+    "team_number": 14,
+    "name": "RPRSC",
+    "school": "โรงเรียนราชประชาสมาสัย ฝ่ายมัธยม ในพระบรมราชูปถัมภ์",
+    "member_count": 2,
+    "male_count": 2,
+    "female_count": 0,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "ณัฐพัชร์ สัตย์ซื่อ", "nickname": "เฟิร์ส", "gender": "male" },
+      { "name": "ชาคริต ภางค์สอาด", "nickname": "สกาย", "gender": "male" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-15",
+    "team_number": 15,
+    "name": "Sensora",
+    "school": "โรงเรียนอยุธยาวิทยาลัย",
+    "member_count": 3,
+    "male_count": 2,
+    "female_count": 1,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "ณพล ปันใจ", "nickname": "น้ำปิง", "gender": "male" },
+      { "name": "นภัสรพี เที่ยงทัต", "nickname": "นาย", "gender": "male" },
+      { "name": "กัญญาณัฐ จันทรา", "nickname": "ขิม", "gender": "female" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-16",
+    "team_number": 16,
+    "name": "Bobbie potato(มิจแท้มิตรเทียม)",
+    "school": "โรงเรียนรุ่งอรุณ",
+    "member_count": 3,
+    "male_count": 0,
+    "female_count": 2,
+    "pending_confirmation_count": 1,
+    "members": [
+      { "name": "ณัฐญา คำไพเราะ", "nickname": "คิทแคท", "gender": "female" },
+      { "name": "พิชญาภา เจียระวงศ์", "nickname": "โมจิ", "gender": "pending" },
+      { "name": "ชนัญชิดา ขันแก้ว", "nickname": "อิม", "gender": "female" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-17",
+    "team_number": 17,
+    "name": "SKT inventor",
+    "school": "โรงเรียนสวนกุหลาบวิทยาลัย ธนบุรี",
+    "member_count": 3,
+    "male_count": 3,
+    "female_count": 0,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "นันท์พิพัฒน์ กอบกลกิจจา", "nickname": "ยูโด", "gender": "male" },
+      { "name": "อัทธเมศร์ ปิ่นทวีเกียรติ", "nickname": "ตุลย์", "gender": "male" },
+      { "name": "พชร บรรพบุรุษสกุล", "nickname": "ข้าวปั้น", "gender": "male" }
+    ],
+    "capacity": 1
+  },
+  {
+    "id": "team-18",
+    "team_number": 18,
+    "name": "NorDor Duo",
+    "school": "โรงเรียนสตรีวิทยา",
+    "member_count": 2,
+    "male_count": 0,
+    "female_count": 2,
+    "pending_confirmation_count": 0,
+    "members": [
+      { "name": "กรกัญญา สวัสดิ์กิจไพโรจน์", "nickname": "เพชรดี", "gender": "female" },
+      { "name": "ภิญญาพัชญ์ สุนทรศิลสังวร", "nickname": "น้ำอิง", "gender": "female" }
+    ],
+    "capacity": 1
+  }
+]
